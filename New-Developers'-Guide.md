@@ -6,11 +6,7 @@ The Git repository for SIPp is at https://github.com/SIPp/sipp. Fork it, check i
 
 # Coding standards
 
-The formal coding guidelines (line length, braces, etc.) are in the README
-file, but the most important part of good coding style (clear variable names,
-informative comments) isn't, because it's much harder to pin down in words.
-Take a look at get_host_and_port, in strings.cpp, for what I think is a short
-but good example of a comprehensible function.
+The Google C++ Style Guide (http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml) is the most extensive C++ style guide I've seen and I recommend it for all new SIPp code.
 
 # Useful tasks
 
