@@ -6,7 +6,7 @@ The Git repository for SIPp is at https://github.com/SIPp/sipp. Fork it, check i
 
 # Coding standards
 
-The Google C++ Style Guide (http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml) is the most extensive C++ style guide I've seen and I recommend it for all new SIPp code.
+The Google C++ Style Guide (https://google.github.io/styleguide/cppguide.html) is the most extensive C++ style guide I've seen and I recommend it for all new SIPp code.
 
 # Useful tasks
 
